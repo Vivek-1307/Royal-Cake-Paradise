@@ -2,6 +2,7 @@ services:
   - type: web
     name: royal-cake-backend
     env: python
+    plan: free
     buildCommand: pip install -r requirements.txt
     startCommand: gunicorn app:app
     envVars:
@@ -16,3 +17,4 @@ databases:
   - name: royal-cake-db
     databaseName: royal_cakes
     user: api_user
+    plan: free
